@@ -1,5 +1,4 @@
 - 👋 Hi, I’m @ImJustB1ll
-- 👀 I’m interested in Game Developer
-- 🌱 I’m currently learning IT Support and Hardware related stuff also Game Development 
-- 💞️ I’m looking to collaborate on Game Project
-- 📫 Reach Me via mail at jouaqinbillyibrahim@gmail.com
+- 👀 I’m a Full-Stack Developer, Game Enthusiast & 3D Enthusiast
+- 🌱 I’m currently learning and sharpening Full-Stack related stuff
+- 📫 Reach Me via mail at jouaqinbilly.work@gmail.com
