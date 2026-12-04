@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @ImJustB1ll
 - 👀 I’m a Full-Stack Developer, Game Enthusiast & 3D Enthusiast
-- 🌱 I’m currently learning and sharpening Full-Stack related stuff
+- 🌱 I’m currently learning and mastering Full-Stack related stuff
 - 📫 Reach Me via mail at jouaqinbilly.work@gmail.com
